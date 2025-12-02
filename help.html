@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help & Support</title>
+    <link rel="stylesheet" href="CSS/help.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="img-container">
+                <img src="path_to_your_logo_image" alt="Logo">
+            </div>
+            <div class="nav-buttons">
+                <ul>
+                    <li><a href="index.html">Home</a>
+                        <ul class="dropdown-list">
+                            <a href="#">About Us</a >
+                            <a href="#">Our Serivices</a >
+                            <a href="#">Testimony</a >
+                        </ul>
+                    </li>
+                    <li><a href="selling.html">Sell</a>
+                        <ul class="dropdown-list">
+                            <a href="#">Sell Products</a>
+                            <a href="#">Sell Services</a>
+                        </ul>
+                    </li>
+                    <li><a href="buying.php">Buy</a>
+                        <ul class="dropdown-list">
+                            <a href="#">Buy Products</a>
+                            <a href="#">Buy Services</a>
+                        </ul>
+                    </li>
+                    <li><a href="education.html">Education</a>
+                    </li>
+                    <li><a href="help.html">Help & Complaint</a>
+                        <ul class="dropdown-list">
+                            <a href="#container-faq">FAQ</a>
+                            <a href="#request">Complaint</a>
+                        </ul>
+                    </li>
+
+                    <li><a href="profile.html" target="_blank"><i class="fas fa-user"></i> Profile</a> <!-- Added icon for profile -->
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div class="body">
+        <h2>FAQ</h2>
+        <div class="container-faq" id="container-faq">
+            <h3>Question 1</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugiat veritatis quisquam natus, tenetur sequi esse eos.</p>
+            <h3>Question 2</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate explicabo excepturi odio molestias consectetur, magni at!</p>
+            <h3>Question 3</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque, numquam. Voluptas quos rerum reprehenderit beatae corrupti3
+            </p>
+        </div>
+        <hr>
+        <h2>Complaint Box: </h2>
+        <div class="container-complaint">
+            <form action="complaint.php" class="request" id="request" method="post">
+                <label for="fname">Full Name: </label>
+                <input type="text" name="fname" class="fname" placeholder="Enter Name" required>
+                <label for="email">Email: </label>
+                <input type="email" name="email" id="email" class="email" placeholder="Enter Mail" required>
+                <label for="complaint">Message: </label>
+                <textarea name="complaint" id="complaint" class="complaint" placeholder="Enter you message" cols="30" rows="10" required></textarea>
+                <input type="submit" value="Submit">
+            </form>
+        </div>
+        <hr>
+    </div>
+    <footer>
+        <a href="#" id="back-to-top" class="back-to-top">Back to top</a>
+        <p>All rights reserved</p>
+        <p>&copy; 2024</p>
+    </footer>
+</body>
+</html>

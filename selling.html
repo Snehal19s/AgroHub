@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell</title>
+    <link rel="stylesheet" href="CSS/selling.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="img-container">
+                <img src="" alt="Logo">
+            </div>
+            <div class="nav-buttons">
+                <ul>
+                    <li><a href="index.html">Home</a>
+                        <ul class="dropdown-list">
+                            <a href="#">About Us</a >
+                            <a href="#">Our Serivices</a >
+                            <a href="#">Testimony</a >
+                        </ul>
+                    </li>
+                    <li><a href="selling.html">Sell</a>
+                        <ul class="dropdown-list">
+                            <a href="#productForm">Sell Products</a>
+                            <a href="#serviceForm">Sell Services</a>
+                        </ul>
+                    </li>
+                    <li><a href="buying.php">Buy</a>
+                        <ul class="dropdown-list">
+                            <a href="#">Buy Products</a>
+                            <a href="#">Buy Services</a>
+                        </ul>
+                    </li>
+                    <li><a href="education.html">Education</a>
+                    </li>
+                    <li><a href="help.html">Help & Complaint</a>
+                        <ul class="dropdown-list">
+                            <a href="#">FAQ</a>
+                            <a href="#">Complaint</a>
+                        </ul>
+                    </li>
+
+                    <li><a href="profile.html" target="_blank"><i class="fas fa-user"></i> Profile</a> <!-- Added icon for profile -->
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <section>
+        <div class="container">
+            <h1>List a Product</h1>
+            <form id="productForm" action="sell_product.php" method="post" enctype="multipart/form-data">
+                <div class="input-group">
+                    <label for="productName">Product Name:</label>
+                    <input type="text" id="productName" name="productName" placeholder="Product Name" required>
+                </div>
+                <div class="input-group">
+                    <label for="productImage">Product Image:</label>
+                    <input type="file" id="productImage" name="productImage" accept="image/*" required>
+                </div>
+                <div class="input-group">
+                    <label for="productDescription">Product Description:</label>
+                    <textarea id="productDescription" name="productDescription" placeholder="Product Description" required></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="productPrice">Price:</label>
+                    <input type="number" id="productPrice" name="productPrice" placeholder="Price" required>
+                </div>
+                <button type="submit">List Product</button>
+            </form>
+        </div>
+        <hr>
+        <div class="container">
+            <h2>List a Service</h2>
+            <form id="serviceForm">
+                <div class="input-group">
+                    <label for="serviceName">Service Name:</label>
+                    <input type="text" id="serviceName" placeholder="Service Name" required>
+                </div>
+                <div class="input-group">
+                    <label for="serviceDescription">Service Description:</label>
+                    <textarea id="serviceDescription" placeholder="Service Description" required></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="servicePrice">Price:</label>
+                    <input type="number" id="servicePrice" placeholder="Price" required>
+                </div>
+                <button type="submit">List Service</button>
+            </form>
+        </div>
+        
+    </section>
+    <footer>
+        <a href="#" id="back-to-top" class="back-to-top">Back to top</a>
+        <p>All rights reserved</p>
+        <p>&copy; 2024</p>
+    </footer>
+   
+</body>
+</html>
